@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "kind": "aisaasinfra-original-source-baseline-attestation",
+  "publicRepository": "aisaasinfra/original-source-baseline",
+  "privateIntegrationRepository": "aisaasinfra/aisaasinfra",
+  "integrationBaselineCommit": "3c09959660f45ba547fb2bb1c7d42559d9c550a1",
+  "integrationBaselineCommitSubject": "chore: add source baseline deployment",
+  "governanceCommit": "ff7ca5b9d0725cfd9ea2f09b9151164e909193c1",
+  "baselineBranch": "baseline/original-source-deploy",
+  "baselineTag": "original-source-deploy-2026-06-01",
+  "protectedRefs": [
+    "refs/heads/baseline/original-source-deploy",
+    "refs/tags/original-source-deploy-2026-06-01"
+  ],
+  "upstreams": {
+    "hotgo": {
+      "repository": "bufanyun/hotgo",
+      "remote": "https://github.com/bufanyun/hotgo.git",
+      "commit": "c6191f7126c0ece4f4357014684f479836643822",
+      "license": "MIT"
+    },
+    "vue-vben-admin": {
+      "repository": "vbenjs/vue-vben-admin",
+      "remote": "https://github.com/vbenjs/vue-vben-admin.git",
+      "commit": "04fbb7a5566e8c5c65e4387780e204c299787a42",
+      "license": "MIT"
+    },
+    "new-api": {
+      "repository": "QuantumNous/new-api",
+      "remote": "https://github.com/QuantumNous/new-api.git",
+      "commit": "0c7aceb8319b2fdc67e7eb65773c30ac87174d3f",
+      "license": "AGPL-3.0"
+    },
+    "pi": {
+      "repository": "earendil-works/pi",
+      "remote": "https://github.com/earendil-works/pi.git",
+      "commit": "3911d6f5cde8335c576e14051578eeffe812ed53",
+      "license": "MIT"
+    },
+    "lobehub": {
+      "repository": "lobehub/lobehub",
+      "remote": "https://github.com/lobehub/lobehub.git",
+      "commit": "58c671b7acd1a0e077b7d757e93b2b433ed50329",
+      "license": "LobeHub Community License"
+    },
+    "librechat": {
+      "repository": "danny-avila/LibreChat",
+      "remote": "https://github.com/danny-avila/LibreChat.git",
+      "commit": "566e20b613389600a7975fd8f7c1bffbe54f06c8",
+      "license": "MIT"
+    },
+    "coai": {
+      "repository": "coaidev/coai",
+      "remote": "https://github.com/coaidev/coai.git",
+      "commit": "3048a493eedcfe75de4d59afd5139847ad3195ed",
+      "license": "Apache-2.0"
+    }
+  },
+  "policy": {
+    "upstreamsAreAuditOnly": true,
+    "brandWorkBelongsInPrivateOwnedSource": true,
+    "publicRepoContainsNoSecrets": true
+  }
+}
